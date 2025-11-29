@@ -1,6 +1,6 @@
 # cosmic-themes
 
-You can download COSMIC Desktop themes that I have created here.
+You can download COSMIC Desktop themes that I have created here. Download the .ron you want and import it using the COSMIC desktop appearance settings or COSMIC Tweaks.
 
 
 ## Awakening
